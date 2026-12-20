@@ -44,6 +44,4 @@
  
 
 
-ㅤenhypen ㅤint.ㅤ
-
-        . ݁₊ ⊹ . ݁˖ . if you follow me, i follow back.
+ㅤ
