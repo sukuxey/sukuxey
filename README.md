@@ -6,18 +6,7 @@
 
 <a href="https://hoonfu.straw.page/">
 <img src="https://img.shields.io/badge/STRAW-000000?style=flat-square" />
-</a>                                                          ˚₊‧꒰ა ☆ ໒꒱ ‧₊˚
- ㅤ◟ㅤㅤㅤㅤalanㅤㅤ,ㅤㅤminorㅤㅤ, ㅤtaken
-                                                      ˚　　　　  ✦　　　.　　. ˚　　　　　 . ✦　　　 　˚　　　　 
-　.   　　˚　　 　*　　 　　✦　　　　.　　　✦　˚ 　　　　 ˚　　　　　　　　
-ㅤ𐔌 ㅤㅤenhypen stanㅤㅤ,ㅤㅤ introvertㅤ  ♡
-
-
-   ㅤㅤ𝘈𝘉𝘖𝘜𝘛 𝘐𝘕𝘛𝘌𝘙𝘈𝘊𝘛𝘐𝘕𝘎:                                     ˚　　　　  ✦　　　.　　. ˚
-   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-     ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ       ˚　　　　  　　　.　　. 　　˚ㅤㅤㅤㅤㅤㅤㅤㅤ  ༚ int , c+h freely .  no age limit.  s-ia
-
-
+</a>                                                     
    
   
   
