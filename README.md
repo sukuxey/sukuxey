@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://hoondiary.atabook.org/">
+>/div> <a href="https://hoondiary.atabook.org/">
 <img src="https://img.shields.io/badge/ATA-000000?style=flat-square" />
 </a>
 
-<a href="https://hoonfu.straw.page/">
+>/div> <a href="https://hoonfu.straw.page/">
 <img src="https://img.shields.io/badge/STRAW-000000?style=flat-square" />
 </a>                                                     
    
