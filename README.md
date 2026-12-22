@@ -1,12 +1,12 @@
 <div align="center">
 
->/div> <a href="https://hoondiary.atabook.org/">
+   <a href="https://hoondiary.atabook.org/">
 <img src="https://img.shields.io/badge/ATA-000000?style=flat-square" />
-</a>
+</a> </div> 
 
->/div> <a href="https://hoonfu.straw.page/">
+ <a href="https://hoonfu.straw.page/">
 <img src="https://img.shields.io/badge/STRAW-000000?style=flat-square" />
-</a>                                                     
+</a> <div/>                                                    
    
   
   
