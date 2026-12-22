@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/STRAW-000000?style=flat-square" />
 </a> <div/>                                                    
  
-  <div align="center"> ‧꒰ა ☆ ໒꒱ ‧₊˚
+  <div align="center">    ‧꒰ა ☆ ໒꒱ ‧₊˚
   
    
    ㅤ◟ㅤㅤㅤㅤalanㅤㅤ,ㅤㅤminorㅤㅤ, ㅤtaken ˚　　　　 ✦　　　.　　. ˚　　　　　 . ✦　　　 　˚　　　　 　.   　　˚　　 　*　　 　　✦　　　　.　　　✦　˚ 　　　　 ˚　　　　　　　　 ㅤ𐔌 ㅤㅤenhypen stanㅤㅤ,ㅤㅤ introvertㅤ ♡
