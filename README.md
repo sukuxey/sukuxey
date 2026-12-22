@@ -11,7 +11,9 @@
 <img src="https://img.shields.io/badge/STRAW-000000?style=flat-square" />
 </a> <div/>                                                    
  
-   ‧꒰ა ☆ ໒꒱ ‧₊˚
+  <div align="center"> ‧꒰ა ☆ ໒꒱ ‧₊˚
+  
+   
    ㅤ◟ㅤㅤㅤㅤalanㅤㅤ,ㅤㅤminorㅤㅤ, ㅤtaken ˚　　　　 ✦　　　.　　. ˚　　　　　 . ✦　　　 　˚　　　　 　.   　　˚　　 　*　　 　　✦　　　　.　　　✦　˚ 　　　　 ˚　　　　　　　　 ㅤ𐔌 ㅤㅤenhypen stanㅤㅤ,ㅤㅤ introvertㅤ ♡
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝘈𝘉𝘖𝘜𝘛 𝘐𝘕𝘛𝘌𝘙𝘈𝘊𝘛𝘐𝘕𝘎: ˚　　　　 ✦　　　.　　. ˚ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ˚　　　　 　　　.　　. 　　˚ㅤㅤㅤㅤㅤㅤㅤㅤ ༚ int , c+h freely . no age limit. s-ia
   
