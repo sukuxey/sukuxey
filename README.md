@@ -1,15 +1,21 @@
 <div align="center">
 
+<a href="https://img.shields.io/badge/vamps-1009-D3D3D3?style=flat-square&labelColor=555555">
+<img src="https://img.shields.io/badge/vamps-1009-D3D3D3?style=flat-square&labelColor=555555" />
+</a>
+
+<br><br>
+
 <a href="https://hoondiary.atabook.org/">
 <img src="https://img.shields.io/badge/ATA-000000?style=flat-square" />
-</a> </div> 
-&nbsp; 
-
-<div align="center">
-
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://hoonfu.straw.page/">
 <img src="https://img.shields.io/badge/STRAW-000000?style=flat-square" />
-</a> <div/>                                                    
+</a>
+
+</div>
+                                           
  
   <div align="center">   ㅤ‧꒰ა ☆ ໒꒱ ‧₊˚
   
