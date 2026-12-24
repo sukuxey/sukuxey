@@ -22,7 +22,9 @@
    
 <br>   ㅤ◟ㅤㅤㅤㅤalanㅤㅤ,ㅤㅤminorㅤㅤ, ㅤtaken ˚　　　　 ✦　　　.　　. ˚　　　　　 . ✦　　　 　˚　　　　 　.   　　˚　　 　*　　 　　✦　　　　.　　　✦　˚ 　　　　 ˚　　　　　　　　 ㅤ𐔌 ㅤㅤenhypen stanㅤㅤ,ㅤㅤ introvertㅤ ♡
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ˚　　　　 ✦　　　.　　. ˚ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ˚　　　　 　　　.　　. 　　˚ㅤㅤㅤㅤㅤㅤㅤㅤ ༚ int , c+h freely . no age limit. s-ia
-  
+
+  <img width="485" height="446" alt="Zrzut ekranu 2026-12-24 124740" src="https://github.com/user-attachments/assets/9177bb5b-bc2c-495e-8b6c-dbbea2bcdebc" />
+
   
 
 
