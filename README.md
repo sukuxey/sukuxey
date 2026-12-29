@@ -23,9 +23,8 @@
 <br>   ㅤ◟ㅤㅤㅤㅤalanㅤㅤ,ㅤㅤminorㅤㅤ, ㅤtaken ˚　　　　 ✦　　　.　　. ˚　　　　　 . ✦　　　 　˚　　　　 　.   　　˚　　 　*　　 　　✦　　　　.　　　✦　˚ 　　　　 ˚　　　　　　　　 ㅤ𐔌 ㅤㅤenhypen stanㅤㅤ,ㅤㅤ introvertㅤ ♡
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ˚　　　　 ✦　　　.　　. ˚ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ˚　　　　 　　　.　　. 　　˚ㅤㅤㅤㅤㅤㅤㅤㅤ ༚ int , c+h freely . no age limit. s-ia
 
- <img width="600" height="600" alt="1906345_YG7wVuir" src="https://github.com/user-attachments/assets/512713ed-d881-4609-9d7c-ff278960c3fa" />
+ <img width="2000" height="2000" alt="Untitled186_20261229214856" src="https://github.com/user-attachments/assets/5a8a577b-347b-4610-890d-f9d90f76f6a0" />
 
- MADE ON PICREW !!
 
   
 
